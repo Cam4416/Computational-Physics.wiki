@@ -21,6 +21,7 @@ def resistance(R1,R2,R3):
 
 
 MATRIX:
+
 ''' python
 import numpy as np
 
