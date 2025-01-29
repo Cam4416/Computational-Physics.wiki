@@ -1,6 +1,6 @@
 REVIEW FUNCTIONS
 
-''' phython
+```python
 
 def resistance(R1,R2,R3):
   
@@ -16,13 +16,12 @@ def resistance(R1,R2,R3):
   Rtot = 1/R
 
   return Rtot
-
-'''
+```
 
 
 MATRIX:
 
-''' python
+```python
 import numpy as np
 
 Vbattery = 9
@@ -42,4 +41,4 @@ print(f"I2   =  {I[1]:4.1f} Amp")
 
 print(f"Itot   =  {I[2]:4.1f} Amp")
 
-'''
+```
