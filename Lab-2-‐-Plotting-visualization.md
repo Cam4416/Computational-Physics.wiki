@@ -187,7 +187,7 @@ plt.plot(tetha, np.tan(tetha),"r^", markersize= 4, alpha= .5)
 ```
 
 ## 3D graphs:
-'''python
+```python
 #Create the figure:
 fig = plt.figure()
 ax = plt.axes(projection = '3d')
@@ -196,12 +196,12 @@ time = np.linspace(0,10)
 x = np.cos(time)
 y = np.sin(time)
 plt.plot(x,y,time) #plot it
-'''
+```
 ![image](https://github.com/user-attachments/assets/d3c2ed5d-03a3-4d5d-9109-aeb20c1eb091)
 
 
 ## Horizontal bar chart:
-'''python
+```python
 fig, ax = plt.subplots()
 
 #create the data
@@ -216,5 +216,5 @@ ax.set_yticks(y_pos, labels=people)
 ax.invert_yaxis()  # labels read top-to-bottom
 ax.set_xlabel('Performance')
 ax.set_title('How fast do you want to go today?')
-'''
+```
 ![image](https://github.com/user-attachments/assets/b3f24ff5-6ab8-4960-99a2-3ec4c0d9a27f)
