@@ -187,6 +187,8 @@ plt.plot(tetha, np.tan(tetha),"r^", markersize= 4, alpha= .5)
 ```
 
 ## 3D graphs:
+
+![image](https://github.com/user-attachments/assets/d3c2ed5d-03a3-4d5d-9109-aeb20c1eb091)
 ```python
 #Create the figure:
 fig = plt.figure()
@@ -197,7 +199,16 @@ x = np.cos(time)
 y = np.sin(time)
 plt.plot(x,y,time) #plot it
 ```
-![image](https://github.com/user-attachments/assets/d3c2ed5d-03a3-4d5d-9109-aeb20c1eb091)
+### To draw points on the graph:
+
+```python
+ax.scatter(x, y, z, color='r', s=100, label="p1")
+```
+
+### To draw arrows:
+```python
+ax.quiver(0, 0, 0, 0.577, 0.577, 0.577, color='r', arrow_length_ratio=0.1)
+```
 
 
 ## Horizontal bar chart:
