@@ -21,7 +21,7 @@ def unitvector (xP,yP,zP,xQ,yQ,zQ):
   return r
 ```
 
-### Fibonacci sequence:
+## Fibonacci sequence:
 ```python
 def fibonacci (n):
   fib = [0,1] #setting up starting list
