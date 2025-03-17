@@ -3,6 +3,7 @@ The goal of this lab is to model the motion of a planet orbiting a star. We will
 
 # Main
 ### Initialize function:
+This function will create the arrays we will use in the calculate function, and then set the first values of the arrays as the initial values that we will set later.  
 ```python
 def initialize (x0, y0, v0x, v0y, tmax, dt):
 
@@ -36,7 +37,8 @@ def initialize (x0, y0, v0x, v0y, tmax, dt):
 ```
 
 ### Write a distance function:
-We assume throughout that the Sun is located at  𝑥=0,𝑦=0, and that the Sun does not move.
+We assume throughout that the Sun is located at  𝑥=0,𝑦=0, and that the Sun does not move. This function calculates the distance between the Earth and the Sun.
+
 ```python
 def distance (x,y):
 
@@ -53,6 +55,8 @@ def distance (x,y):
 ```
 
 ### Write calculate function:
+This function is where the main calculation occurs. It calculates velocity in both directions, time, and the position. The if statement will be used in a second moment to let us see the difference between using the Euler method and the Euler-Cromer method to calculate the x and y position arrays.
+
 ```python
 def calculate (tarr, xarr, yarr, vxarr, vyarr, dt, cromer = True):
 
@@ -84,6 +88,7 @@ def calculate (tarr, xarr, yarr, vxarr, vyarr, dt, cromer = True):
 ```
 
 ### Write plot function:
+This function simplifies the procedure of making plots multiple times. For this type of graphical representation, we will use subplots: one with the position, one between the position, the radius, and time between the velocities, and time.
 ```python
 def make_plots (tarr, xarr, yarr, vxarr, vyarr):
 
@@ -98,7 +103,6 @@ def make_plots (tarr, xarr, yarr, vxarr, vyarr):
             
   no return
   '''
-
 
   plt.figure(figsize=(15,4))
   plt.subplots_adjust(wspace=.35)
@@ -132,6 +136,8 @@ def make_plots (tarr, xarr, yarr, vxarr, vyarr):
 ```
 
 ### Write main function:
+This is the main function that calls all the previous built functions: initialize, calculate and make plots. The result should be the our final and complete arrays.
+
 ```python
 def main (x0, y0, v0x, v0y, tmax, dt, cromer = True):
   '''
@@ -174,9 +180,8 @@ Result:
 ### Reflection:
 Both the radius and the velocity change a little during time, as we can see the little fluctuation in the second and third graphs.
 
-## Modifying the initial velocity
-
-### Let's increase the initial velocity by one and readjust the tmax so that the planet completes at least one full orbit.
+## Modifying the initial velocity:
+Let's increase the initial velocity by one and readjust the tmax so that the planet completes at least one full orbit.
 ```python
 x0 = 1 # initial x position in AU
 y0 = 0 # initial y position in AU
@@ -192,7 +197,7 @@ tarr, xarr, yarr, vxarr, vyarr = main (x0, y0, v0x, v0y, tmax, dt, cromer = True
 
 ![image](https://github.com/user-attachments/assets/cadf9fd9-5ecc-4773-91be-d056efebff00)
 
-### Same thing but decreasing the initial velocity by one
+Now let's do the same thing but decreasing the initial velocity by one:
 ```python
 x0 = 1 # initial x position in AU
 y0 = 0 # initial y position in AU
@@ -209,7 +214,7 @@ tarr, xarr, yarr, vxarr, vyarr = main (x0, y0, v0x, v0y, tmax, dt, cromer = True
 ### Reflection:
 
 When the initial velocity is increased, the y position increases too, making the Earth's orbit more elliptical. The distance between the Earth and the Sun (the radius) seems to increase from 1 to 2 in the first half of the orbit and decrease to 1 in the second half. The opposite happens for the speed, as we add velocity to the initial launch at the beginning, the velocity is max and slowly gets smaller until it grows again. The speed and the distance from the sun are inversely proportional.
-When the initial velocity is decreased, the y position decreases too, making the orbit elliptical. The distance between the Earth and the Sun is smaller than the radius with a non-changed initial velocity and seems to decrease during the first half of the orbit and increase again during the second half. The opposite happens for the speed, the velocity will increase in the first part and decrease in the second. Again the speed and the distance are inversely proportional.
+When the initial velocity is decreased, the y position decreases too, making the orbit elliptical. The distance between the Earth and the Sun is smaller than the radius with a non-changed initial velocity and seems to decrease during the first half of the orbit and increase again during the second half. The opposite happens for the speed, the velocity will increase in the first part and decrease in the second. Again, the speed and the distance are inversely proportional.
 I think my two graphs are consistent with Kepler's 1st law as the two motions described seem to be elliptical orbits with the Sun at the right/ left foci. The difference between a circular and elliptical orbit is in the radius: in the circular one, the radius remains constant during the whole path, while in the elliptical orbit the radius changes.
 Yes, because when at the beginning we added the velocity, the radius became bigger, therefore the orbit will be bigger, while when we decreased the initial velocity by 1 in the second graph the radius became smaller.
 
