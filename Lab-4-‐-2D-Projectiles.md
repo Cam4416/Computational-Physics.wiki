@@ -103,6 +103,32 @@ for s in theta0:
 
 ![image](https://github.com/user-attachments/assets/f0c117ca-4255-40ce-93a9-7ab18fdde3a9)
 
+### Rearranging the code to have no air resistance
+```python
+myB2 = 0
+
+theta0_deg = np.arange(15,90,15)
+
+theta0 = np.radians(theta0_deg)
+
+for s in theta0:
+  v0x = v0*np.cos(s)
+  v0y = v0*np.sin(s)
+
+  t, x, y, vx, vy = calculate(x0,y0,v0x,v0y,dt,m, myB2)
+  plt.plot(x,y,'.')
+  plt.title('Projectile of a cannon ball at different angles')
+  plt.xlabel('x position')
+  plt.ylabel('y position')
+  plt.legend
+
+```
+
+This is the result without air resistance:
+
+![image](https://github.com/user-attachments/assets/573be3f5-efaa-4481-b28a-1d1663a4ca84)
+
+
 # Final conclusions:
 * As the angle becomes bigger the air resistance increases and the ball fall at lower values of x
 * Without air resistance the ball will fall further away as no drag force is involved in the projectile.
