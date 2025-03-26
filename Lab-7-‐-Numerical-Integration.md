@@ -1,6 +1,6 @@
 # Goal:
-The goal of this lab is to write a function to implement the trapezoid method of integration and use it to calculate the integral in several different physical situations.
-To check our work, we will compare the function with Python's built-in numerical integrators.
+The goal of this lab is to write a function used to calculate the area under the curve of different functions.
+To check our work, we will compare the function with Python's built-in modules.
 
 # Main:
 ## Part 1: Write a Function to Implement the Trapezoid Integration Method
@@ -44,12 +44,8 @@ Unsurprisingly, this time, the percentage error was 0.00%
 ## Part 3: Integral of the Gaussian Distribution
 For this part of the lab, we were asked to find the area under the curve of the Gaussian Distribution.
 
-The gaussian function (aka normal distribution) is:
-$$f(x) = \frac{1}{\sqrt{2 \pi} \sigma} e^{-\frac{1}{2}\left(\frac{x-\bar{x}}{\sigma}\right)^2}$$
-
-where:
-* $\bar{x}$ is the average of a distribution
-* $\sigma$ is the standard deviation of the distribution
+The Gaussian function or normal distribution is:
+$$f(x) = \frac{1}{\sqrt{2 \pi} \sigma} e^{-\frac{1}{2}\left(\frac{x-\bar{x}}{\sigma}\right)^2}$$ where $\bar{x}$ is the average of a distribution and $\sigma$ is the standard deviation of the distribution.
 
 We started by creating a function that represents the Gaussian function in terms of x, the x mean, and sigma.
 Then we repeated the same procedure above and calculated the areas under the Gaussian function with a range between $-\sigma \le x \le \sigma$, $-2\sigma \le x \le 2\sigma$ and $-3\sigma \le x \le 3\sigma $, always with an error of 0.00%
@@ -98,6 +94,6 @@ def mcintegrate (xrandom, yrandom, visualize = False):
     y = mycircle(x, r=2)
     plt.plot(x, y, 'k')
 ```
-Result:
+The result shows the function in black, the random numbers outside the curve in red, and the random numbers inside the curve in blue:
 
 ![download](https://github.com/user-attachments/assets/2c659501-0492-447d-9e24-c628f7dba9c1)
