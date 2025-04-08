@@ -61,7 +61,7 @@ plt.plot(t, f4, 'r--')
 Through this graph, we notice that the frequencies that have a significant amplitude (coefficient>10) are the ones with 1 Hz, 0.25 Hz, and 2 Hz frequencies. To notice a correlation between these frequencies and the frequencies of the waves used to calculate the sum wave, we use the formula $f = w/2*pi$ and find out that the frequencies match.
 Same for the amplitudes.
 
-##Part 3: Analyzing the Periodicity in Sunspots
+## Part 3: Analyzing the Periodicity in Sunspots
 We uploaded a data file that has the observed number of sunspots for each month since January 1749.
 Then we used the Fourier Transform function to analyze the periodicity of the number of sunspots.
 
