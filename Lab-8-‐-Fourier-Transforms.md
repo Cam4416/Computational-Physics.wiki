@@ -215,4 +215,11 @@ This is the result:
 
 ![image](https://github.com/user-attachments/assets/da1a6bab-b52c-48ad-a6a0-9203670a172b)
 
-Part 9:
+## Part 9: Read in wav file and analyze it
+In this part the goal is to analyze how different combination of waves produces different timbres for different instruments.
+We downloaded different instruments (trumpet, violin, flute, piano) playing the same note C4, which is the same as 262 Hz for the dominant wave.
+We then take the FFT (power vs frequency) and plot the results for all the instruments. 
+
+![image](https://github.com/user-attachments/assets/1c2a23ad-05ad-41aa-be29-ac79272fe928)
+
+As the final part of the lab, we added some noise to our previously downloaded file. We did this by first taking the rfft of the original sound and then setting one of the fourier coefficients to a non zero value. To generate a new file we had to take the irfft of that new signal.
