@@ -24,5 +24,22 @@ Plotting the Acceleration, Velocity, and Displacement vs time this is the result
 I then plotted the Fourier spectrum of the acceleration, velocity, and displacement data. Firstly, I got the frequency using the fft.rfftfreq module, and then I calculated the amplitude using the np.abs module.
 
  
-![image](https://github.com/user-attachments/assets/4a0f2db2-443e-4133-ac9d-6041793576ad)
+![image](https://github.com/user-attachments/assets/fb5010b6-d70a-427a-aa85-26210b881940)
 
+
+At 0.5 Hz frequency, the amplitude is maximum. Between 0 Hz and 2 Hz, the Fourier spectrum shows large amplitudes. The frequencies between the three graphs are slightly different, but the peak values remain the same.
+
+Now, knowing that the scaling relation between resonant frequency/period and the number of stories in a building is:
+
+$$ f_0 = \frac{10}{N_{stories}} $$
+
+or
+
+$$ T_0 = 0.1 N_{stories} $$
+
+Knowing this, I calculated what size the buildings would resonate if another similar earthquake hit Mexico City: 
+
+0.5 Hz = 10/Nstories
+Nstories = 10/0.5 = 20 stories
+
+After this analysis, I would suggest avoiding building structures with less than 20 stories, as those types of buildings have the same natural frequency of the 8 magnitude earthquake that happened in Mexico City; so those buildings are likely to fall when subjected to this type of earthquake.
