@@ -103,3 +103,6 @@ I graphed the particle both using 100 steps and 1000 steps. Below is the result 
 
 ![image](https://github.com/user-attachments/assets/1bfec48f-725f-42f3-af41-d6dd163d7394)
 
+
+## Part 4: Animate Brownian Motion
+In this part, we animated a particle going through Brownian Motion. The animation has 100 timesteps (the speed of the animation), and an interval = 300. To animate the particle we referenced to a previous lab.
